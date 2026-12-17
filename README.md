@@ -73,6 +73,10 @@ node server.js
 
 The server listens on `0.0.0.0:${PORT:-3000}`.
 
+## Deploy from GitHub
+
+This is a Node.js app with server-side `/api/*` routes. GitHub Pages cannot run `server.js`, so the complete app will not work by selecting the repository as a Pages site alone. The included `render.yaml` configures a Render Web Service: push the repository to GitHub, connect that repo in Render, and let it build with `npm install` and start with `npm start`. The Wikidata/Cinemeta catalog works without a secret; `TMDB_API_KEY` is optional and can be set in the hosting provider's environment settings for provider-level availability. Do not commit a `.env` file.
+
 ## Project structure
 
 ```text

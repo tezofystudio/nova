@@ -22,7 +22,7 @@ const loadMoreWrap = qs('#worldLoadMoreWrap');
 const loadMoreButton = qs('#worldLoadMore');
 
 const SORTS = ['popularity.desc', 'primary_release_date.desc', 'vote_average.desc', 'vote_count.desc'];
-const MEDIA_TYPES = ['all', 'movie', 'series', 'program', 'miniseries', 'special', 'documentary', 'animation'];
+const MEDIA_TYPES = ['all', 'movie', 'feature', 'short', 'series', 'program', 'miniseries', 'special', 'documentary', 'animation'];
 const params = new URLSearchParams(window.location.search);
 
 let countries = [];
@@ -67,7 +67,7 @@ async function boot() {
     if (searchInput) searchInput.value = state.q;
     const credit = qs('#worldAttribution p');
     if (credit) {
-      credit.textContent = 'Countries and territories use ISO codes from Wikidata. Language choices are the official-language records we have for the selected market; movie/TV metadata and available languages depend on source coverage. JustWatch links are country-specific searches. No copyrighted full-length video is hosted here.';
+      credit.textContent = 'Countries and territories use ISO codes from Wikidata. After selecting a market, the language menu combines language-use and official-language records; title availability depends on source coverage. JustWatch links are country-specific searches. No copyrighted full-length video is hosted here.';
     }
     load(true);
   } catch {
