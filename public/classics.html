@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#08080a">
+  <meta name="description" content="Watch full-length public-domain classics on NOVA, streamed from the Internet Archive.">
+  <title>Classics — NOVA</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://archive.org">
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body data-page="classics">
+  <div id="site-nav"></div>
+
+  <main>
+    <header class="page-head">
+      <div class="page-head-inner">
+        <div>
+          <div class="page-kicker">Free to watch · Public domain</div>
+          <h1>Classics</h1>
+          <p>Full-length films in the public domain, streamed straight from the Internet Archive. Silent landmarks, screwball comedies, film noir and cult horror — free, legal and yours to keep.</p>
+        </div>
+        <div class="page-count" id="pageCount">Loading titles…</div>
+      </div>
+    </header>
+
+    <div class="filter-bar">
+      <div class="genre-scroll" id="kindChips" aria-label="Filter by category"></div>
+      <div class="sort-wrap">
+        <select class="sort-select" id="genreSelect" aria-label="Filter by genre">
+          <option value="">All genres</option>
+        </select>
+      </div>
+      <div class="sort-wrap">
+        <select class="sort-select" id="sortSelect" aria-label="Sort classics">
+          <option value="popular">Most watched</option>
+          <option value="year-desc">Newest</option>
+          <option value="year-asc">Oldest</option>
+          <option value="title">A–Z</option>
+        </select>
+      </div>
+      <div class="sort-wrap sort-wrap--search">
+        <input class="sort-input" id="classicSearch" type="search" placeholder="Search classics…" autocomplete="off" spellcheck="false" aria-label="Search classics">
+      </div>
+    </div>
+
+    <div class="title-grid" id="browseGrid"></div>
+    <p class="grid-status" id="browseStatus" style="padding-top:14px"></p>
+  </main>
+
+  <div id="site-footer"></div>
+  <div id="mobile-nav"></div>
+
+  <script type="module" src="/js/pages/classics.js"></script>
+</body>
+</html>

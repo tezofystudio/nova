@@ -1,0 +1,14 @@
+{
+  "name": "nova-streaming",
+  "version": "1.0.0",
+  "private": true,
+  "description": "NOVA - a cinematic movie and TV discovery app with global catalogs, public-domain classics, and legal watch links.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

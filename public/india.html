@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#08080a">
+  <meta name="description" content="Explore Indian movies across languages and genres, with trailers and legal streaming availability in India.">
+  <title>Indian Cinema — NOVA</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://image.tmdb.org">
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body data-page="india">
+  <div id="site-nav"></div>
+
+  <main>
+    <header class="page-head">
+      <div class="page-head-inner">
+        <div>
+          <div class="page-kicker">Across languages · Legal availability</div>
+          <h1>Indian Cinema</h1>
+          <p>Explore films produced in India across Hindi, Tamil, Telugu, Malayalam, Kannada, Bengali and more. Find trailers and check legal streaming options available in India.</p>
+        </div>
+        <div class="page-count" id="pageCount">Checking catalog…</div>
+      </div>
+    </header>
+
+    <div class="filter-bar india-filter-bar">
+      <div class="genre-scroll india-language-scroll" id="languageChips" aria-label="Filter by original language"></div>
+      <div class="india-filter-controls">
+        <div class="sort-wrap">
+          <select class="sort-select" id="genreSelect" aria-label="Filter by genre">
+            <option value="">All genres</option>
+          </select>
+        </div>
+        <div class="sort-wrap">
+          <select class="sort-select" id="yearSelect" aria-label="Filter by release year">
+            <option value="">All years</option>
+          </select>
+        </div>
+        <div class="sort-wrap">
+          <select class="sort-select" id="sortSelect" aria-label="Sort Indian movies">
+            <option value="popularity.desc">Popular</option>
+            <option value="primary_release_date.desc">Newest</option>
+            <option value="vote_average.desc">Top rated</option>
+            <option value="vote_count.desc">Most rated</option>
+          </select>
+        </div>
+        <div class="sort-wrap sort-wrap--search india-search-wrap">
+          <input class="sort-input" id="indiaSearch" type="search" placeholder="Search Indian movies…" autocomplete="off" spellcheck="false" aria-label="Search Indian movies">
+        </div>
+      </div>
+    </div>
+
+    <div class="title-grid" id="indiaGrid"></div>
+    <p class="grid-status" id="indiaStatus" style="padding-top:14px"></p>
+
+    <div class="load-more-wrap" id="indiaLoadMoreWrap" style="display:none">
+      <button class="btn btn--outline load-more" id="indiaLoadMore" type="button">Load more</button>
+    </div>
+
+    <aside class="india-attribution" id="indiaAttribution">
+      <p>Indian film data is supplied by Wikidata and Cinemeta. Availability links open JustWatch India; provider listings can change.</p>
+    </aside>
+  </main>
+
+  <div id="site-footer"></div>
+  <div id="mobile-nav"></div>
+
+  <script type="module" src="/js/pages/india.js"></script>
+</body>
+</html>

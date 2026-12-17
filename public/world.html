@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#08080a">
+  <meta name="description" content="Explore movies, series, and TV from countries and territories around the world, with language and genre filters.">
+  <title>World Cinema — NOVA</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://images.metahub.space">
+  <link rel="preconnect" href="https://image.tmdb.org">
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body data-page="world">
+  <div id="site-nav"></div>
+
+  <main>
+    <header class="page-head">
+      <div class="page-head-inner">
+        <div>
+          <div class="page-kicker">Country · Language · Screen stories</div>
+          <h1>World Cinema</h1>
+          <p>Explore films, series and television across country and territory codes. Choose a market to see its recorded languages, then filter by media type, genre, year or title.</p>
+        </div>
+        <div class="page-count" id="worldCount">Loading country list…</div>
+      </div>
+    </header>
+
+    <div class="filter-bar world-filter-bar">
+      <div class="world-filter-grid">
+        <div class="sort-wrap world-country-wrap">
+          <select class="sort-select" id="worldCountry" aria-label="Filter by country or territory">
+            <option value="">All countries and territories</option>
+          </select>
+        </div>
+        <div class="sort-wrap">
+          <select class="sort-select" id="worldMedia" aria-label="Filter by media type">
+            <option value="all">All media</option>
+          </select>
+        </div>
+        <div class="sort-wrap">
+          <select class="sort-select" id="worldLanguage" aria-label="Filter by language">
+            <option value="">All available languages</option>
+          </select>
+        </div>
+        <div class="sort-wrap">
+          <select class="sort-select" id="worldGenre" aria-label="Filter by genre or subject">
+            <option value="">All genres</option>
+          </select>
+        </div>
+        <div class="sort-wrap">
+          <select class="sort-select" id="worldYear" aria-label="Filter by release year">
+            <option value="">All years</option>
+          </select>
+        </div>
+        <div class="sort-wrap">
+          <select class="sort-select" id="worldSort" aria-label="Sort titles">
+            <option value="popularity.desc">Popular</option>
+            <option value="primary_release_date.desc">Newest</option>
+            <option value="vote_average.desc">Top rated</option>
+            <option value="vote_count.desc">Most rated</option>
+          </select>
+        </div>
+        <div class="sort-wrap sort-wrap--search world-search-wrap">
+          <input class="sort-input" id="worldSearch" type="search" placeholder="Search titles worldwide…" autocomplete="off" spellcheck="false" aria-label="Search titles worldwide">
+        </div>
+      </div>
+      <p class="world-language-note" id="worldLanguageNote">Language choices come from country-language records; title coverage depends on the public catalogs.</p>
+    </div>
+
+    <div class="title-grid" id="worldGrid"></div>
+    <p class="grid-status" id="worldStatus" style="padding-top:14px"></p>
+
+    <div class="load-more-wrap" id="worldLoadMoreWrap" style="display:none">
+      <button class="btn btn--outline load-more" id="worldLoadMore" type="button">Load more</button>
+    </div>
+
+    <aside class="world-attribution" id="worldAttribution">
+      <p>Country and language filters are compiled from Wikidata ISO and language records. Titles and artwork are enriched from Cinemeta when an IMDb match exists. Legal watch links open a country-specific JustWatch search. The catalog does not stream copyrighted films.</p>
+    </aside>
+  </main>
+
+  <div id="site-footer"></div>
+  <div id="mobile-nav"></div>
+
+  <script type="module" src="/js/pages/world.js"></script>
+</body>
+</html>
